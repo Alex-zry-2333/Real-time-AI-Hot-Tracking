@@ -404,8 +404,8 @@
     "category": "audio",
     "description_cn": "开源TTS服务器",
     "description_en": "Open source TTS server",
-    "stars": 1118,
-    "last_updated": "2026-10-30T05:51:55Z",
+    "stars": 1115,
+    "last_updated": "2026-11-19T21:50:05Z",
     "added_date": "2026-06-10T14:28:50.251780",
     "status": "active"
   },
@@ -414,8 +414,8 @@
     "category": "audio",
     "description_cn": "AI视频翻译和配音工具",
     "description_en": "AI video translation and dubbing tool",
-    "stars": 19688,
-    "last_updated": "2026-11-09T17:57:42Z",
+    "stars": 19905,
+    "last_updated": "2026-11-30T12:22:31Z",
     "added_date": "2026-06-10T14:28:50.251780",
     "status": "active"
   },
@@ -424,8 +424,8 @@
     "category": "audio",
     "description_cn": "跨平台AI研究助手",
     "description_en": "Cross-platform AI research assistant",
-    "stars": 67128,
-    "last_updated": "2026-11-09T22:35:33Z",
+    "stars": 78041,
+    "last_updated": "2026-11-30T17:49:35Z",
     "added_date": "2026-06-10T14:28:50.251780",
     "status": "active"
   },
@@ -434,8 +434,8 @@
     "category": "dataset",
     "description_cn": "大语言模型统一评测框架",
     "description_en": "Unified LLM evaluation framework",
-    "stars": 14433,
-    "last_updated": "2026-11-09T16:36:13Z",
+    "stars": 14559,
+    "last_updated": "2026-11-30T17:26:21Z",
     "added_date": "2026-06-10T14:28:50.251780",
     "status": "active"
   },
