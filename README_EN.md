@@ -1,7 +1,7 @@
 # 🔥 Real-time AI Hot Tracking
 
 > Tracking the hottest AI open-source projects on GitHub, updated weekly
-> Last updated: 2026-12-08
+> Last updated: 2026-12-14
 
 ## 📌 About
 

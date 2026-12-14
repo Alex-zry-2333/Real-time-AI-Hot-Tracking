@@ -1,9 +1,9 @@
 {
-  "current_batch": 9,
+  "current_batch": 0,
   "total_batches": 9,
   "projects_per_batch": 10,
   "last_run": "2026-12-08T05:57:50.518494",
-  "week_start": "2026-11-17T04:53:46.445333",
+  "week_start": "2026-12-14T11:41:36.525225",
   "active_count": 84,
   "archived_count": 0,
   "total_projects": 84
